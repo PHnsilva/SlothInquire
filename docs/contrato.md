@@ -4,7 +4,7 @@ Versão documental inicial: `v1`. Rotas abaixo são propostas; não existe endpo
 
 ## Fronteiras de confiança
 
-O consumidor é identificado por credencial destinada ao SlothQuery, conferida no servidor. A identidade da pessoa e o recorte autorizado precisam ser demonstráveis, por token adequado ou delegação autenticada entre serviços. Emissor, audiência e mecanismo exatos serão definidos na prova de integração; não reutilizar um token destinado a outra API.
+O consumidor é identificado por credencial destinada ao SlothInquiry, conferida no servidor. A identidade da pessoa e o recorte autorizado precisam ser demonstráveis, por token adequado ou delegação autenticada entre serviços. Emissor, audiência e mecanismo exatos serão definidos na prova de integração; não reutilizar um token destinado a outra API.
 
 Campos enviados no corpo, como setor, aplicação ou nome da pessoa, são filtros solicitados e nunca prova de autorização. O adaptador recebe um escopo efetivo conferido no servidor e nega fontes/ações não autorizadas. O mesmo recorte protege textos, títulos, contagens, referências e logs. Revogação deve impedir novas consultas, inclusive por cache ou índice anterior.
 

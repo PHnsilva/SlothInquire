@@ -1,4 +1,4 @@
-# Documentação do SlothQuery
+# Documentação do SlothInquiry
 
 Contrato inicial de um serviço independente de consultas, em revisão. Especificação não comprova implementação nem publicação.
 

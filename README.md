@@ -1,8 +1,10 @@
-# SlothQuery
+# SlothInquiry
 
 Serviço de consultas reutilizável, integrado aos sistemas como ferramenta. Interpreta perguntas, consulta fontes autorizadas, calcula respostas numéricas e apresenta informações com referências verificáveis.
 
 **Estado: contrato inicial, sem API, mecanismo de busca ou integração com modelo implementados.** Este repositório público contém somente especificações e exemplos fictícios. Nenhuma conta, chave, cobrança ou implantação foi criada.
+
+“Inquiry” é o substantivo inglês para uma pergunta ou pedido de informação ([Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/inquiry)); “inquire” é o verbo “perguntar” ([Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/inquire)). O nome descreve o serviço como produto e evita a associação técnica de “query” a banco de dados. Mantemos “Sloth” como marca de família. A busca pública por correspondência exata não encontrou outro repositório “SlothInquiry”; isso não é uma pesquisa jurídica de marca ou domínio.
 
 ## Fluxo proposto
 
@@ -29,7 +31,7 @@ Busca híbrida, vetores, reranker, agentes autônomos, escrita em sistemas de or
 
 ## Contrato e integração
 
-Cada consumidor mantém sua interface, regras de negócio e permissões. O SlothQuery recebe operações de leitura por adaptadores e devolve respostas estruturadas; não substitui o cadastro nem o armazenamento principal dos sistemas.
+Cada consumidor mantém sua interface, regras de negócio e permissões. O SlothInquiry recebe operações de leitura por adaptadores e devolve respostas estruturadas; não substitui o cadastro nem o armazenamento principal dos sistemas.
 
 - [Contrato de consulta e exemplos fictícios](docs/contrato.md)
 - [Implantação, proteção de dados e custo](docs/implantacao.md)
